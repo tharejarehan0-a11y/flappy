@@ -5,33 +5,6 @@ JavaScript, or more specifically, a JavaScript game engine called
 KAPLAY.js. And yes, by the very end of this guide, you'll have a game
 that you can actually play.*
 
-## Before we start
-
-I read the way you wrote your original tutorial, and here's what makes
-your style feel like *you*:
-
--   You talk directly to the reader. You use words like "we", "you" and
-    "let's", so it feels like we're building the project together.
--   You explain what we're about to do before showing the code. You
-    don't just throw a code block at someone and expect them to
-    understand it.
--   You use simple, everyday explanations instead of making everything
-    sound like a textbook.
--   You keep the energy up with little comments like "Let's goooooo!"
-    and "don't worry".
--   You introduce a concept, show the code, and then explain the pieces
-    one by one.
--   You sometimes use informal spelling and phrasing. I've kept the
-    friendly, excited voice, but cleaned up spelling and punctuation so
-    the guide is easier to read.
-
-So that's the approach I'm using below: **your conversational tutorial
-style, but with a clearer learning order, beginner-friendly
-explanations, and a few technical corrections where the original code
-could confuse someone.**
-
-------------------------------------------------------------------------
-
 ## Assets
 
 Don't worry about the assets, we've got them. They're available in the
